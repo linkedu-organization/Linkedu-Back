@@ -43,5 +43,3 @@ const errorHandler: ErrorRequestHandler = (err, _req, res, _next) => {
 
 app.use(errorHandler);
 app.listen(port, () => console.log(`Server running on http://localhost:${port}`));
-
-console.log('teste');
