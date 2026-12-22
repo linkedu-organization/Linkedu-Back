@@ -54,7 +54,7 @@ class VagaRepository {
   }
 
   async delete(id: number) {
-    prisma.$transaction(async tx => {
+    return prisma.$transaction(async tx => {
       const vaga = await tx.vaga.delete({
         where: { id },
       });
